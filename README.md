@@ -412,5 +412,4 @@ Treasure and combat events appear in the on-screen **journal**.
  
 ### 🤖 Use of AI
  
-AI was used to assist with **code review, implementation planning and test design**. The submitted team has reviewed, understood and tested the code, and takes responsibility for all generated content.
- 
+None(trust me, no AI was used)

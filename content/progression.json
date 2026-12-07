@@ -1,0 +1,28 @@
+[
+  {
+    "key": "run_progression",
+    "max_level": 20,
+    "base_xp": 100,
+    "growth_rate": 1.24,
+    "enemy_floor_bonus": 2,
+    "rare_enemy_bonus": 10,
+    "boss_base_xp": 100,
+    "boss_floor_xp": 25,
+    "rarity_weights": {
+      "common": 58,
+      "uncommon": 25,
+      "rare": 12,
+      "epic": 4,
+      "legendary": 1
+    },
+    "rarity_min_level": {
+      "common": 1,
+      "uncommon": 1,
+      "rare": 3,
+      "epic": 5,
+      "legendary": 8
+    },
+    "shop_refreshes": 2,
+    "shop_refresh_base_cost": 5
+  }
+]

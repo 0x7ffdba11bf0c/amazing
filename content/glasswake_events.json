@@ -1,0 +1,387 @@
+[
+  {
+    "key": "glasswake_tide_pool",
+    "title": "LA SOURCE SOUS LE MIROIR",
+    "description": "L'eau claire remonte entre les dalles et referme deux blessures.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 2,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_bell_toll",
+    "title": "LA CLOCHE DES DETTES",
+    "description": "Le battant fend votre paume, mais la bourse coincee dans son socle contient quatre credits.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 4,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_drowned_portolan",
+    "title": "LE PORTOLAN MOUILLE",
+    "description": "Une carte trace la route du boss; son cartographe reclame un credit pour vous la ceder.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_shell_choir",
+    "title": "LE CHOEUR DES COQUILLES",
+    "description": "Le chant vous apprend douze points d'experience, mais les coquilles coupent la peau.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_anchor_cache",
+    "title": "L'ANCRE ET LA MECHE",
+    "description": "Une bombe runique est arrimee sous l'ancre; vous sacrifiez une potion pour liberer la corde.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 1,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_salt_store",
+    "title": "LE GARDE-MANGER NOYE",
+    "description": "Trois credits et une potion se sont conserves dans une jarre de sel hermetique.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_cracked_beacon",
+    "title": "LA BALISE FENDUE",
+    "description": "La balise revele le secteur voisin et vous rend un point de vie; son allumage consume une bombe.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 1
+    }
+  },
+  {
+    "key": "glasswake_mirror_tax",
+    "title": "LE PEAGE DU REFLET",
+    "description": "Le miroir vous enseigne huit points d'experience, puis preleve un credit.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_tide_hoard",
+    "title": "LA CACHE DU COURANT",
+    "description": "Quatre credits attendent dans un coffre; sa serrure broie une bombe runique.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 4,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 1
+    }
+  },
+  {
+    "key": "glasswake_divers_pack",
+    "title": "LE SAC DU PLONGEUR",
+    "description": "Une potion intacte se cache dans un paquet, mais fouiller les eclats vous blesse.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_false_lighthouse",
+    "title": "LE FAUX PHARE",
+    "description": "Une echelle instable dessine la route du boss sur la carte et vous entaille la main.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_sunken_index",
+    "title": "L'INDEX SUBMERGE",
+    "description": "Le registre vous livre douze points d'experience au prix d'une potion utilisee comme encre.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 1,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_nacre_garden",
+    "title": "LE JARDIN DE NACRE",
+    "description": "Les feuilles de nacre soignent deux blessures, mais exigent un credit pour etre cueillies.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 2,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_black_sail",
+    "title": "LA VOILE SANS NAVIRE",
+    "description": "La voile cache deux credits et une bombe; son mat vous frappe en tombant.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_prism_map",
+    "title": "LE PRISME DES PASSES",
+    "description": "Un prisme revele le secteur voisin et refracte une potion oubliee.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_pearl_choir",
+    "title": "LES PERLES QUI SE SOUVIENNENT",
+    "description": "Le chant des perles transmet dix points d'experience, mais son echo blesse vos oreilles.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 10,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_mooring_ring",
+    "title": "L'ANNEAU D'AMARRAGE",
+    "description": "Trois credits sont coinces sous un anneau dont le verrou consomme une bombe.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 1
+    }
+  },
+  {
+    "key": "glasswake_empty_chair",
+    "title": "LA CHAISE DU PILOTE",
+    "description": "Une chaleur reste dans le siege vide et vous rend un point de vie.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_tideglass",
+    "title": "LE SABLE DES MAREES",
+    "description": "Le sablier revele le secteur voisin, puis garde un credit comme prix du passage.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "glasswake_last_spark",
+    "title": "LA DERNIERE ETINCELLE",
+    "description": "Une bombe runique dort dans la lanterne; la derniere marche de verre vous coupe.",
+    "biome": "glasswake",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  }
+]

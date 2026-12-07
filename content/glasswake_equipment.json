@@ -1,0 +1,56 @@
+[
+  {
+    "key": "armor_miroir_ecume",
+    "name": "CUIRASSE D'ECUME",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "miroir"
+  },
+  {
+    "key": "armor_miroir_jardin",
+    "name": "ARMURE DU JARDIN DE NACRE",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "miroir"
+  },
+  {
+    "key": "armor_miroir_phare",
+    "name": "MANTEAU DU PHARE CREUX",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "miroir"
+  },
+  {
+    "key": "weapon_miroir_opale",
+    "name": "LAME D'OPALE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "focus",
+    "effect_power": 1,
+    "set_key": "miroir"
+  },
+  {
+    "key": "weapon_miroir_maree",
+    "name": "TRIDENT DES MAREES MORTES",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": "miroir"
+  },
+  {
+    "key": "weapon_miroir_etoile",
+    "name": "FENDOIR DE L'ETOILE NOYEE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "venom",
+    "effect_power": 3,
+    "set_key": "miroir"
+  }
+]

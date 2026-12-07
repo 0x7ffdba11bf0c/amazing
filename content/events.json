@@ -1,0 +1,2220 @@
+[
+  {
+    "key": "echo",
+    "title": "ECHO ANCIEN",
+    "description": "Une voix vous offre un indice; le chemin vers le boss se trace sur la carte.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "shrine",
+    "title": "AUTEL FENDU",
+    "description": "Une rune pulse sous la poussiere; elle ranime vos forces et laisse une potion intacte.",
+    "reward": {
+      "health": 2,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "traveler",
+    "title": "MARCHAND ERRANT",
+    "description": "Un voyageur vous fait signe.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_01",
+    "title": "ARCHIVES - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_02",
+    "title": "ARCHIVES - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_03",
+    "title": "ARCHIVES - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_04",
+    "title": "ARCHIVES - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_05",
+    "title": "ARCHIVES - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_06",
+    "title": "ARCHIVES - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_07",
+    "title": "ARCHIVES - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_08",
+    "title": "ARCHIVES - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_09",
+    "title": "ARCHIVES - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "archives_10",
+    "title": "ARCHIVES - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_01",
+    "title": "GALERIE - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_02",
+    "title": "GALERIE - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_03",
+    "title": "GALERIE - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_04",
+    "title": "GALERIE - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_05",
+    "title": "GALERIE - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_06",
+    "title": "GALERIE - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_07",
+    "title": "GALERIE - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_08",
+    "title": "GALERIE - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_09",
+    "title": "GALERIE - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "galerie_10",
+    "title": "GALERIE - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_01",
+    "title": "SANCTUAIRE - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_02",
+    "title": "SANCTUAIRE - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_03",
+    "title": "SANCTUAIRE - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_04",
+    "title": "SANCTUAIRE - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_05",
+    "title": "SANCTUAIRE - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_06",
+    "title": "SANCTUAIRE - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_07",
+    "title": "SANCTUAIRE - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_08",
+    "title": "SANCTUAIRE - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_09",
+    "title": "SANCTUAIRE - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "sanctuaire_10",
+    "title": "SANCTUAIRE - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_01",
+    "title": "PASSAGE - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_02",
+    "title": "PASSAGE - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_03",
+    "title": "PASSAGE - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_04",
+    "title": "PASSAGE - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_05",
+    "title": "PASSAGE - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_06",
+    "title": "PASSAGE - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_07",
+    "title": "PASSAGE - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_08",
+    "title": "PASSAGE - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_09",
+    "title": "PASSAGE - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "passage_10",
+    "title": "PASSAGE - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_01",
+    "title": "ATELIER - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_02",
+    "title": "ATELIER - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_03",
+    "title": "ATELIER - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_04",
+    "title": "ATELIER - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_05",
+    "title": "ATELIER - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_06",
+    "title": "ATELIER - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_07",
+    "title": "ATELIER - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_08",
+    "title": "ATELIER - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_09",
+    "title": "ATELIER - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "atelier_10",
+    "title": "ATELIER - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_01",
+    "title": "JARDIN - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_02",
+    "title": "JARDIN - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_03",
+    "title": "JARDIN - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_04",
+    "title": "JARDIN - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_05",
+    "title": "JARDIN - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_06",
+    "title": "JARDIN - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_07",
+    "title": "JARDIN - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_08",
+    "title": "JARDIN - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_09",
+    "title": "JARDIN - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "jardin_10",
+    "title": "JARDIN - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_01",
+    "title": "OBSERVATOIRE - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_02",
+    "title": "OBSERVATOIRE - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_03",
+    "title": "OBSERVATOIRE - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_04",
+    "title": "OBSERVATOIRE - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_05",
+    "title": "OBSERVATOIRE - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_06",
+    "title": "OBSERVATOIRE - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_07",
+    "title": "OBSERVATOIRE - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_08",
+    "title": "OBSERVATOIRE - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_09",
+    "title": "OBSERVATOIRE - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "observatoire_10",
+    "title": "OBSERVATOIRE - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_01",
+    "title": "CRYPTE - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_02",
+    "title": "CRYPTE - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_03",
+    "title": "CRYPTE - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_04",
+    "title": "CRYPTE - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_05",
+    "title": "CRYPTE - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_06",
+    "title": "CRYPTE - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_07",
+    "title": "CRYPTE - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_08",
+    "title": "CRYPTE - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_09",
+    "title": "CRYPTE - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "crypte_10",
+    "title": "CRYPTE - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_01",
+    "title": "CAMP - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_02",
+    "title": "CAMP - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_03",
+    "title": "CAMP - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_04",
+    "title": "CAMP - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_05",
+    "title": "CAMP - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_06",
+    "title": "CAMP - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_07",
+    "title": "CAMP - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_08",
+    "title": "CAMP - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_09",
+    "title": "CAMP - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "camp_10",
+    "title": "CAMP - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_01",
+    "title": "CITADELLE - LA LAMPE MUETTE",
+    "description": "Une lueur ancienne vacille sous la poussiere; elle revele un secteur voisin et une potion oubliee.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_02",
+    "title": "CITADELLE - LE CARTOGRAPHE ABSENT",
+    "description": "Une silhouette laisse une carte inachevee; le chemin vers le boss se dessine.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_03",
+    "title": "CITADELLE - LA CLOCHE FENDUE",
+    "description": "Un tintement sourd resonne derriere la pierre, pres de provisions de secours.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_04",
+    "title": "CITADELLE - LE MASQUE DE VERRE",
+    "description": "Un masque intact repose sur un autel brise; une bombe est cachee sous le verre coupant.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_05",
+    "title": "CITADELLE - LA TABLE DES VEILLEURS",
+    "description": "Des traces fraiches autour de la table menent a des bandages et une potion.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_06",
+    "title": "CITADELLE - LE MIROIR NOIR",
+    "description": "Le miroir livre un souvenir instructif, mais son reflet exige une piece.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_07",
+    "title": "CITADELLE - LA CLEF SANS SERRURE",
+    "description": "La clef froide ouvre une niche contenant quelques credits et une potion.",
+    "reward": {
+      "health": 0,
+      "credits": 3,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_08",
+    "title": "CITADELLE - LE LIVRE DES NOMS",
+    "description": "Les noms du livre interdit livrent du savoir, mais leur lecture vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_09",
+    "title": "CITADELLE - LA ROUE IMMOBILE",
+    "description": "La roue ouvre un secteur voisin et libere une potion de secours.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "citadelle_10",
+    "title": "CITADELLE - LE MESSAGER DE CENDRE",
+    "description": "Un messager de cendre propose un paquet scelle: une bombe et quelques credits.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "quiet_spring",
+    "title": "LA SOURCE VOILEE",
+    "description": "Une source claire coule dans une auge de pierre; son eau peut rendre jusqu'a deux PV.",
+    "reward": {
+      "health": 2,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "buried_payroll",
+    "title": "LA SOLDE OUBLIEE",
+    "description": "Sous les registres d'une garnison, une bourse intacte contient quatre credits de solde.",
+    "reward": {
+      "health": 0,
+      "credits": 4,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "watchlight",
+    "title": "LA LANTERNE DE VEILLE",
+    "description": "En rallumant la lanterne d'un guetteur, sa lumiere balaie les embranchements voisins.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "mapmakers_fee",
+    "title": "LE DERNIER REPERAGE",
+    "description": "Un cartographe mourant marque la route du boss sur votre carte, en echange d'un credit pour l'huile de sa lampe.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0,
+      "reveal_path": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 1,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "automaton_core",
+    "title": "LE COEUR DE L'AUTOMATE",
+    "description": "Une bombe reste coincee dans un automate. L'extraire vous entaille la main.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "scout_stretcher",
+    "title": "LA CIVIERE DE L'ECLAIREUR",
+    "description": "Un eclaireur a laisse des bandages et une potion avant de reprendre la route.",
+    "reward": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "memory_urn",
+    "title": "L'URNE DES MEMOIRES",
+    "description": "Les cendres d'un archiviste murmurent une lecon ancienne, mais leur souffle vous blesse.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 12,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "smugglers_cache",
+    "title": "LA CACHE DES CONTREBANDIERS",
+    "description": "Derriere une pierre descellee, une potion et deux credits attendent encore leur proprietaire.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "armory_rack",
+    "title": "LE RACK SCELLE",
+    "description": "Un ratelier de garde conserve une bombe et deux credits de consigne.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 1
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "pilgrim_lantern",
+    "title": "LA LANTERNE DU PELERIN",
+    "description": "Un pelerin a cache une potion dans sa lanterne; sa derniere veille revele les passages proches.",
+    "reward": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 1,
+      "bombs": 0,
+      "reveal_area": true
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "votive_ledger",
+    "title": "LE REGISTRE DES VEILLEURS",
+    "description": "Le registre detaille les tactiques des veilleurs et signale deux credits d'arriere-solde.",
+    "reward": {
+      "health": 0,
+      "credits": 2,
+      "experience": 8,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 0,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  },
+  {
+    "key": "shard_purse",
+    "title": "LA BOURSE AUX ECLATS",
+    "description": "Quatre credits brillent derriere un sceau de verre; le briser vous ouvre la paume.",
+    "reward": {
+      "health": 0,
+      "credits": 4,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    },
+    "penalty": {
+      "health": 1,
+      "credits": 0,
+      "experience": 0,
+      "potions": 0,
+      "bombs": 0
+    }
+  }
+]

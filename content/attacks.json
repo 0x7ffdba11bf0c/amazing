@@ -1,0 +1,6 @@
+[
+  {"key":"quick","name":"FRAPPE RAPIDE","energy_cost":2,"minimum_damage":1,"maximum_damage":2,"critical_chance":0.0,"affinity":"neutral"},
+  {"key":"heavy","name":"COUP PUISSANT","energy_cost":4,"minimum_damage":3,"maximum_damage":5,"critical_chance":0.0,"affinity":"neutral"},
+  {"key":"rune","name":"ONDE RUNIQUE","energy_cost":5,"minimum_damage":2,"maximum_damage":6,"critical_chance":0.0,"affinity":"arcane"},
+  {"key":"critical","name":"ESTOC CRITIQUE","energy_cost":7,"minimum_damage":2,"maximum_damage":8,"critical_chance":0.45,"affinity":"neutral"}
+]

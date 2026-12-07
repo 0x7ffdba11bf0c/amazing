@@ -1,0 +1,20 @@
+[
+  {"class_id":"sentinelle","key":"vitalite","name":"VITALITE","description":"+1 PV maximum.","required_level":2,"stat":"max_health","amount":1,"prerequisite":null},
+  {"class_id":"sentinelle","key":"peau-de-fer","name":"PEAU DE FER","description":"+1 armure.","required_level":2,"stat":"armor","amount":1,"prerequisite":null},
+  {"class_id":"sentinelle","key":"coup-de-bouclier","name":"COUP DE BOUCLIER","description":"+1 degat d'arme.","required_level":3,"stat":"weapon_damage","amount":1,"prerequisite":"peau-de-fer"},
+  {"class_id":"duelliste","key":"lame-aigue","name":"LAME AIGUISE","description":"+1 degat d'arme.","required_level":2,"stat":"weapon_damage","amount":1,"prerequisite":null},
+  {"class_id":"duelliste","key":"pas-vif","name":"PAS VIF","description":"+1 PV maximum.","required_level":2,"stat":"max_health","amount":1,"prerequisite":null},
+  {"class_id":"duelliste","key":"riposte","name":"RIPOSTE","description":"+1 bombe au prochain palier.","required_level":3,"stat":"bombs","amount":1,"prerequisite":"lame-aigue"},
+  {"class_id":"arcaniste","key":"vitalite-occulte","name":"VITALITE OCCULTE","description":"+1 PV maximum.","required_level":2,"stat":"max_health","amount":1,"prerequisite":null},
+  {"class_id":"arcaniste","key":"conduit-runique","name":"CONDUIT RUNIQUE","description":"+1 degat d'arme.","required_level":2,"stat":"weapon_damage","amount":1,"prerequisite":null},
+  {"class_id":"arcaniste","key":"breuvage-etherique","name":"BREUVAGE ETHERIQUE","description":"+1 potion.","required_level":3,"stat":"potions","amount":1,"prerequisite":"conduit-runique"},
+  {"class_id":"ranger","key":"pieges","name":"PIEGES RUNIQUES","description":"+1 bombe.","required_level":2,"stat":"bombs","amount":1,"prerequisite":null},
+  {"class_id":"ranger","key":"visee","name":"VISEE","description":"+1 degat d'arme.","required_level":2,"stat":"weapon_damage","amount":1,"prerequisite":null},
+  {"class_id":"ranger","key":"survie","name":"SURVIE","description":"+1 PV maximum.","required_level":3,"stat":"max_health","amount":1,"prerequisite":"visee"},
+  {"class_id":"alchimiste","key":"fiole","name":"FIOLE SUPPLEMENTAIRE","description":"+1 potion.","required_level":2,"stat":"potions","amount":1,"prerequisite":null},
+  {"class_id":"alchimiste","key":"melange-instabil","name":"MELANGE INSTABLE","description":"+1 bombe.","required_level":2,"stat":"bombs","amount":1,"prerequisite":null},
+  {"class_id":"alchimiste","key":"recuperation","name":"RECUPERATION","description":"+1 PV maximum.","required_level":3,"stat":"max_health","amount":1,"prerequisite":"fiole"},
+  {"class_id":"occultiste","key":"lame-rituelle","name":"LAME RITUELLE","description":"+1 degat d'arme.","required_level":2,"stat":"weapon_damage","amount":1,"prerequisite":null},
+  {"class_id":"occultiste","key":"pacte-sanglant","name":"PACTE SANGLANT","description":"+1 PV maximum.","required_level":2,"stat":"max_health","amount":1,"prerequisite":null},
+  {"class_id":"occultiste","key":"bombe-spectrale","name":"BOMBE SPECTRALE","description":"+1 bombe.","required_level":3,"stat":"bombs","amount":1,"prerequisite":"lame-rituelle"}
+]

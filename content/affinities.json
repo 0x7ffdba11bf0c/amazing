@@ -1,0 +1,13 @@
+[
+  {"key":"neutral","biomes":["catacombs"],"strong_against":[],"resistant_to":[],"immune_to":[]},
+  {"key":"fire","biomes":["ashlands"],"strong_against":["nature","ice"],"resistant_to":["fire","nature"],"immune_to":[]},
+  {"key":"nature","biomes":["blackwood"],"strong_against":["water","earth"],"resistant_to":["nature","water"],"immune_to":[]},
+  {"key":"ice","biomes":["frostcrypt"],"strong_against":["nature","air"],"resistant_to":["ice","water"],"immune_to":[]},
+  {"key":"shadow","biomes":["abyss"],"strong_against":["arcane","light"],"resistant_to":["shadow","arcane"],"immune_to":[]},
+  {"key":"arcane","biomes":["glasswake"],"strong_against":["shadow"],"resistant_to":["arcane"],"immune_to":[]},
+  {"key":"water","biomes":[],"strong_against":["fire","earth"],"resistant_to":["water","fire"],"immune_to":[]},
+  {"key":"light","biomes":[],"strong_against":["shadow"],"resistant_to":["light"],"immune_to":[]},
+  {"key":"air","biomes":[],"strong_against":["nature"],"resistant_to":["air","earth"],"immune_to":[]},
+  {"key":"earth","biomes":[],"strong_against":["fire","lightning"],"resistant_to":["earth","nature"],"immune_to":[]},
+  {"key":"lightning","biomes":[],"strong_against":["water","air"],"resistant_to":["lightning"],"immune_to":[]}
+]

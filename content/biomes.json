@@ -1,0 +1,44 @@
+[
+  {
+    "key": "catacombs",
+    "name": "CATACOMBES",
+    "accent": "blood",
+    "enemy_telegraph_interval": 3,
+    "event_epilogue": "Les noms graves dans la pierre semblent retenir chaque passage."
+  },
+  {
+    "key": "blackwood",
+    "name": "BOIS NOIR",
+    "accent": "moss",
+    "enemy_telegraph_interval": 4,
+    "event_epilogue": "Les racines du Bois noir se referment lentement derriere vous."
+  },
+  {
+    "key": "ashlands",
+    "name": "TERRES DE CENDRE",
+    "accent": "gold",
+    "enemy_telegraph_interval": 2,
+    "event_epilogue": "Les cendres retombent sur vos traces avant que vous ne repartiez."
+  },
+  {
+    "key": "frostcrypt",
+    "name": "CRYPTE DE GIVRE",
+    "accent": "cold",
+    "enemy_telegraph_interval": 5,
+    "event_epilogue": "Le givre etouffe les sons et fige la scene dans la pierre."
+  },
+  {
+    "key": "abyss",
+    "name": "ABIME",
+    "accent": "wine",
+    "enemy_telegraph_interval": 6,
+    "event_epilogue": "Le silence de l'Abime absorbe les derniers echos."
+  },
+  {
+    "key": "glasswake",
+    "name": "VEILLE DE VERRE",
+    "accent": "mystic",
+    "enemy_telegraph_interval": 7,
+    "event_epilogue": "Au loin, le Phare creux cligne une fois sous la maree."
+  }
+]

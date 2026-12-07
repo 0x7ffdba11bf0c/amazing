@@ -1,0 +1,956 @@
+[
+  {
+    "key": "armor_common",
+    "name": "COTTE DE CUIR",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": ""
+  },
+  {
+    "key": "armor_rare",
+    "name": "ARMURE DES VEILLEURS",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "thorns",
+    "effect_power": 2,
+    "set_key": ""
+  },
+  {
+    "key": "armor_epic",
+    "name": "ARMURE DU ROI SANS NOM",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "regeneration",
+    "effect_power": 3,
+    "set_key": ""
+  },
+  {
+    "key": "weapon_common",
+    "name": "DAGUE DE FER",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": ""
+  },
+  {
+    "key": "weapon_rare",
+    "name": "LAME DES ANCIENS",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": ""
+  },
+  {
+    "key": "weapon_epic",
+    "name": "LAME DES ECHOS",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "focus",
+    "effect_power": 3,
+    "set_key": ""
+  },
+  {
+    "key": "armor_brume_veilleur",
+    "name": "COTTE DE BRUME VEILLEUR",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_titan",
+    "name": "COTTE DE BRUME TITAN",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "thorns",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_roi",
+    "name": "COTTE DE BRUME ROI",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "regeneration",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_exile",
+    "name": "COTTE DE BRUME EXILE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_lune",
+    "name": "COTTE DE BRUME LUNE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "thorns",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_sentinelle",
+    "name": "COTTE DE BRUME SENTINELLE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "regeneration",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_oracle",
+    "name": "COTTE DE BRUME ORACLE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_fantome",
+    "name": "COTTE DE BRUME FANTOME",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "thorns",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_pionnier",
+    "name": "COTTE DE BRUME PIONNIER",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "regeneration",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_brume_souverain",
+    "name": "COTTE DE BRUME SOUVERAIN",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "armor_cendre_veilleur",
+    "name": "COTTE DE CENDRE VEILLEUR",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "thorns",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_titan",
+    "name": "COTTE DE CENDRE TITAN",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "regeneration",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_roi",
+    "name": "COTTE DE CENDRE ROI",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_exile",
+    "name": "COTTE DE CENDRE EXILE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "thorns",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_lune",
+    "name": "COTTE DE CENDRE LUNE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "regeneration",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_sentinelle",
+    "name": "COTTE DE CENDRE SENTINELLE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "ward",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_oracle",
+    "name": "COTTE DE CENDRE ORACLE",
+    "slot": "armor",
+    "rarity_power": 1,
+    "effect": "thorns",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_fantome",
+    "name": "COTTE DE CENDRE FANTOME",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_pionnier",
+    "name": "COTTE DE CENDRE PIONNIER",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "ward",
+    "effect_power": 2,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_cendre_souverain",
+    "name": "COTTE DE CENDRE SOUVERAIN",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "thorns",
+    "effect_power": 2,
+    "set_key": "cendre"
+  },
+  {
+    "key": "armor_racines_veilleur",
+    "name": "COTTE DE RACINES VEILLEUR",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_titan",
+    "name": "COTTE DE RACINES TITAN",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "ward",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_roi",
+    "name": "COTTE DE RACINES ROI",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "thorns",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_exile",
+    "name": "COTTE DE RACINES EXILE",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_lune",
+    "name": "COTTE DE RACINES LUNE",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "ward",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_sentinelle",
+    "name": "COTTE DE RACINES SENTINELLE",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "thorns",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_oracle",
+    "name": "COTTE DE RACINES ORACLE",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_fantome",
+    "name": "COTTE DE RACINES FANTOME",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "ward",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_pionnier",
+    "name": "COTTE DE RACINES PIONNIER",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "thorns",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_racines_souverain",
+    "name": "COTTE DE RACINES SOUVERAIN",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "armor_givre_veilleur",
+    "name": "COTTE DE GIVRE VEILLEUR",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "ward",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_titan",
+    "name": "COTTE DE GIVRE TITAN",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "thorns",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_roi",
+    "name": "COTTE DE GIVRE ROI",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "regeneration",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_exile",
+    "name": "COTTE DE GIVRE EXILE",
+    "slot": "armor",
+    "rarity_power": 2,
+    "effect": "ward",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_lune",
+    "name": "COTTE DE GIVRE LUNE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_sentinelle",
+    "name": "COTTE DE GIVRE SENTINELLE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "regeneration",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_oracle",
+    "name": "COTTE DE GIVRE ORACLE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "ward",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_fantome",
+    "name": "COTTE DE GIVRE FANTOME",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_pionnier",
+    "name": "COTTE DE GIVRE PIONNIER",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "regeneration",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_givre_souverain",
+    "name": "COTTE DE GIVRE SOUVERAIN",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "ward",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "armor_eclipse_veilleur",
+    "name": "COTTE DE ECLIPSE VEILLEUR",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_titan",
+    "name": "COTTE DE ECLIPSE TITAN",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "regeneration",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_roi",
+    "name": "COTTE DE ECLIPSE ROI",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "ward",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_exile",
+    "name": "COTTE DE ECLIPSE EXILE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_lune",
+    "name": "COTTE DE ECLIPSE LUNE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "regeneration",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_sentinelle",
+    "name": "COTTE DE ECLIPSE SENTINELLE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "ward",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_oracle",
+    "name": "COTTE DE ECLIPSE ORACLE",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_fantome",
+    "name": "COTTE DE ECLIPSE FANTOME",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "regeneration",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_pionnier",
+    "name": "COTTE DE ECLIPSE PIONNIER",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "ward",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "armor_eclipse_souverain",
+    "name": "COTTE DE ECLIPSE SOUVERAIN",
+    "slot": "armor",
+    "rarity_power": 3,
+    "effect": "thorns",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_brume_veilleur",
+    "name": "LAME DE BRUME VEILLEUR",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_titan",
+    "name": "LAME DE BRUME TITAN",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "siphon",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_roi",
+    "name": "LAME DE BRUME ROI",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "focus",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_exile",
+    "name": "LAME DE BRUME EXILE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_lune",
+    "name": "LAME DE BRUME LUNE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "siphon",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_sentinelle",
+    "name": "LAME DE BRUME SENTINELLE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "focus",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_oracle",
+    "name": "LAME DE BRUME ORACLE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_fantome",
+    "name": "LAME DE BRUME FANTOME",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "siphon",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_pionnier",
+    "name": "LAME DE BRUME PIONNIER",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "focus",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_brume_souverain",
+    "name": "LAME DE BRUME SOUVERAIN",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": "brume"
+  },
+  {
+    "key": "weapon_cendre_veilleur",
+    "name": "LAME DE CENDRE VEILLEUR",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "siphon",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_titan",
+    "name": "LAME DE CENDRE TITAN",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "focus",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_roi",
+    "name": "LAME DE CENDRE ROI",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_exile",
+    "name": "LAME DE CENDRE EXILE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "siphon",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_lune",
+    "name": "LAME DE CENDRE LUNE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "focus",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_sentinelle",
+    "name": "LAME DE CENDRE SENTINELLE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "venom",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_oracle",
+    "name": "LAME DE CENDRE ORACLE",
+    "slot": "weapon",
+    "rarity_power": 1,
+    "effect": "siphon",
+    "effect_power": 1,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_fantome",
+    "name": "LAME DE CENDRE FANTOME",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "focus",
+    "effect_power": 2,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_pionnier",
+    "name": "LAME DE CENDRE PIONNIER",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "venom",
+    "effect_power": 2,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_cendre_souverain",
+    "name": "LAME DE CENDRE SOUVERAIN",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": "cendre"
+  },
+  {
+    "key": "weapon_racines_veilleur",
+    "name": "LAME DE RACINES VEILLEUR",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "focus",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_titan",
+    "name": "LAME DE RACINES TITAN",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "venom",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_roi",
+    "name": "LAME DE RACINES ROI",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_exile",
+    "name": "LAME DE RACINES EXILE",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "focus",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_lune",
+    "name": "LAME DE RACINES LUNE",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "venom",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_sentinelle",
+    "name": "LAME DE RACINES SENTINELLE",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_oracle",
+    "name": "LAME DE RACINES ORACLE",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "focus",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_fantome",
+    "name": "LAME DE RACINES FANTOME",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "venom",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_pionnier",
+    "name": "LAME DE RACINES PIONNIER",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_racines_souverain",
+    "name": "LAME DE RACINES SOUVERAIN",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "focus",
+    "effect_power": 2,
+    "set_key": "racines"
+  },
+  {
+    "key": "weapon_givre_veilleur",
+    "name": "LAME DE GIVRE VEILLEUR",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "venom",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_titan",
+    "name": "LAME DE GIVRE TITAN",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "siphon",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_roi",
+    "name": "LAME DE GIVRE ROI",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "focus",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_exile",
+    "name": "LAME DE GIVRE EXILE",
+    "slot": "weapon",
+    "rarity_power": 2,
+    "effect": "venom",
+    "effect_power": 2,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_lune",
+    "name": "LAME DE GIVRE LUNE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "siphon",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_sentinelle",
+    "name": "LAME DE GIVRE SENTINELLE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "focus",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_oracle",
+    "name": "LAME DE GIVRE ORACLE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "venom",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_fantome",
+    "name": "LAME DE GIVRE FANTOME",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "siphon",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_pionnier",
+    "name": "LAME DE GIVRE PIONNIER",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "focus",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_givre_souverain",
+    "name": "LAME DE GIVRE SOUVERAIN",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "venom",
+    "effect_power": 3,
+    "set_key": "givre"
+  },
+  {
+    "key": "weapon_eclipse_veilleur",
+    "name": "LAME DE ECLIPSE VEILLEUR",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "siphon",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_titan",
+    "name": "LAME DE ECLIPSE TITAN",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "focus",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_roi",
+    "name": "LAME DE ECLIPSE ROI",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "venom",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_exile",
+    "name": "LAME DE ECLIPSE EXILE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "siphon",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_lune",
+    "name": "LAME DE ECLIPSE LUNE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "focus",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_sentinelle",
+    "name": "LAME DE ECLIPSE SENTINELLE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "venom",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_oracle",
+    "name": "LAME DE ECLIPSE ORACLE",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "siphon",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_fantome",
+    "name": "LAME DE ECLIPSE FANTOME",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "focus",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_pionnier",
+    "name": "LAME DE ECLIPSE PIONNIER",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "venom",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  },
+  {
+    "key": "weapon_eclipse_souverain",
+    "name": "LAME DE ECLIPSE SOUVERAIN",
+    "slot": "weapon",
+    "rarity_power": 3,
+    "effect": "siphon",
+    "effect_power": 3,
+    "set_key": "eclipse"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"key":"sentinelle","name":"SENTINELLE","description":"Robuste, avec une armure qui amortit les coups.","max_health":7,"armor":1,"armor_name":"ARMURE DE SENTINELLE","weapon_damage":0,"weapon_name":"AUCUNE","potions":1,"bombs":1,"unlockable":false,"affinity":"earth"},
+  {"key":"duelliste","name":"DUELLISTE","description":"Une rapiere affutee pour frapper plus fort.","max_health":5,"armor":0,"armor_name":"AUCUNE","weapon_damage":1,"weapon_name":"RAPIERE DE DUELLISTE","potions":1,"bombs":1,"unlockable":false,"affinity":"neutral"},
+  {"key":"arcaniste","name":"ARCANISTE","description":"Fragile, mais commence avec des ressources equilibrees.","max_health":4,"armor":0,"armor_name":"AUCUNE","weapon_damage":0,"weapon_name":"AUCUNE","potions":2,"bombs":1,"unlockable":false,"affinity":"arcane"},
+  {"key":"ranger","name":"RANGER","description":"Prepare deux bombes runiques avant l'exploration.","max_health":5,"armor":0,"armor_name":"AUCUNE","weapon_damage":0,"weapon_name":"AUCUNE","potions":1,"bombs":2,"unlockable":false,"affinity":"nature"},
+  {"key":"alchimiste","name":"ALCHIMISTE","description":"Emporte une potion supplementaire pour durer.","max_health":5,"armor":0,"armor_name":"AUCUNE","weapon_damage":0,"weapon_name":"AUCUNE","potions":2,"bombs":1,"unlockable":false,"affinity":"fire"},
+  {"key":"occultiste","name":"OCCULTISTE","description":"Un combattant occulte, arme d'une lame et de bombes runiques.","max_health":4,"armor":0,"armor_name":"AUCUNE","weapon_damage":1,"weapon_name":"LAME RITUELLE","potions":1,"bombs":2,"unlockable":true,"affinity":"shadow"}
+]

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mazegen"
+version = "1.0.0"
+description = "Reusable randomized maze generator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE.md"]
+authors = [{name = "A-Maze-ing contributors"}]
+dependencies = ["pygame-ce>=2.5.8"]
+
+[tool.setuptools]
+include-package-data = true
+py-modules = [
+    "a_maze_ing",
+    "game_ui",
+    "main",
+    "maze_generator",
+    "save_manager",
+]
+packages = [
+    "audio",
+    "content",
+    "core",
+    "dungeon",
+    "entities",
+    "gameplay",
+    "inventory",
+    "progression",
+    "saves",
+    "tools",
+    "ui",
+    "ui.components",
+    "ui.screens",
+]
+
+[tool.setuptools.package-data]
+content = ["*.json"]

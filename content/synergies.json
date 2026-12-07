@@ -1,0 +1,42 @@
+[
+  {
+    "key": "critical_mastery",
+    "name": "Maitrise critique",
+    "description": "Les coups critiques frappent encore plus fort.",
+    "requirements": {"keen_edge": 2, "cruel_precision": 1},
+    "effect": "critical_damage",
+    "amount": 0.25
+  },
+  {
+    "key": "elemental_conduit",
+    "name": "Conduit elementaire",
+    "description": "Les competences elementaires gagnent en puissance.",
+    "requirements": {"elemental_power": 2, "arcane_study": 1},
+    "effect": "status_chance_bonus",
+    "amount": 0.15
+  },
+  {
+    "key": "iron_citadel",
+    "name": "Citadelle de fer",
+    "description": "Une garde supplementaire absorbe un coup au debut de chaque combat.",
+    "requirements": {"bulwark": 2, "vitality": 2},
+    "effect": "first_hit_ward",
+    "amount": 1
+  },
+  {
+    "key": "arcane_loop",
+    "name": "Boucle arcanique",
+    "description": "Les competences rendent 1 EN apres leur utilisation.",
+    "requirements": {"arcane_study": 3, "efficient_casting": 1},
+    "effect": "skill_energy_refund",
+    "amount": 1
+  },
+  {
+    "key": "bounty_covenant",
+    "name": "Pacte de prime",
+    "description": "Les boss vaincus rapportent 4 credits supplementaires.",
+    "requirements": {"scavenger": 2, "boss_hunter": 1},
+    "effect": "boss_credit_bonus",
+    "amount": 4
+  }
+]

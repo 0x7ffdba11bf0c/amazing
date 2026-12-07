@@ -1,0 +1,5 @@
+[
+  {"key":"common","label":"COMMUN","power":1,"accent":"ivory"},
+  {"key":"rare","label":"RARE","power":2,"accent":"cold"},
+  {"key":"epic","label":"EPIQUE","power":3,"accent":"gold"}
+]

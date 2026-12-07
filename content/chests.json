@@ -1,0 +1,5 @@
+[
+  {"key":"supply","title":"CACHE DE RAVITAILLEMENT","threshold":0.2,"credits_min":2,"credits_max":4,"potions":2,"experience":15,"gear_chance":0.1},
+  {"key":"ancient","title":"COFFRE ANCIEN","threshold":0.9,"credits_min":3,"credits_max":7,"potions":1,"experience":20,"gear_chance":0.45},
+  {"key":"gilded","title":"COFFRE DORE","threshold":1.0,"credits_min":7,"credits_max":10,"potions":1,"experience":30,"gear_chance":0.8}
+]

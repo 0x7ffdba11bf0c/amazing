@@ -1,0 +1,5 @@
+[
+  {"key":"poison","name":"POISON","default_turns":2,"damage_per_turn":1,"blocks_action":false},
+  {"key":"burn","name":"BRULURE","default_turns":2,"damage_per_turn":1,"blocks_action":false},
+  {"key":"stun","name":"ETOURDISSEMENT","default_turns":1,"damage_per_turn":0,"blocks_action":true}
+]

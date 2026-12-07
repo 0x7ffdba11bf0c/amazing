@@ -1,5 +1,4 @@
-*This project has been created as part of the 42 curriculum by swaville and adugue.*
- 
+
 <div align="center">
  
 # 🧩 A-Maze-ing
